@@ -1,62 +1,83 @@
-<p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f0c29,50:302b63,100:24243e&height=200&section=header&text=Shade&fontSize=70&fontColor=ffffff&animation=fadeIn&fontAlignY=38" />
-</p>
+## Hola, I'm [Shade!](https://github.com/Shadex-Nyx) 👋
 
-<h1 align="center">Hey, moi c'est <a href="https://github.com/Shadex-Nyx">Shade</a> ! 👋</h1>
+<h3 align="center">Développeur JavaScript passionné, je code dans l'ombre 🌙</h3>
 
 <p align="center">
   <a href="https://github.com/Shadex-Nyx">
-    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1000&color=8B5CF6&center=true&vCenter=true&width=500&lines=D%C3%A9veloppeur+JavaScript+passionn%C3%A9;Je+code+dans+l'ombre+%F0%9F%8C%91;Toujours+en+train+d'apprendre" />
+    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&pause=1000&color=8B5CF6&center=true&vCenter=true&width=480&lines=Bienvenue+sur+mon+profil+!;D%C3%A9veloppeur+JavaScript;Toujours+en+train+d'apprendre" />
   </a>
 </p>
 
-<h3 align="center">J'écris du code la nuit et je transforme mes idées en projets concrets 🌙</h3>
+<p align="left"> <img src="https://komarev.com/ghpvc/?username=Shadex-Nyx&label=Views&color=blueviolet&style=plastic" alt="Shade" /> </p>
 
-<p align="center">
-  <img src="https://komarev.com/ghpvc/?username=Shadex-Nyx&label=Views&color=8b5cf6&style=for-the-badge" />
-</p>
+<a href="https://t.me/shadexe">
+  <img align="left" alt="Shade's Telegram" width="30px" src="https://cdn.jsdelivr.net/npm/simple-icons@v15/icons/telegram.svg" />
+</a>
+<a href="https://github.com/Shadex-Nyx">
+  <img align="left" alt="Shade's Github" width="30px" src="https://cdn.jsdelivr.net/npm/simple-icons@v15/icons/github.svg" />
+</a>
+<a href="https://instagram.com/x.shade108">
+  <img align="left" alt="Shade's Instagram" width="30px" src="https://cdn.jsdelivr.net/npm/simple-icons@v15/icons/instagram.svg" />
+</a>
+<a href="https://facebook.com/shade.userX">
+  <img align="left" alt="Shade's Facebook" width="30px" src="https://cdn.jsdelivr.net/npm/simple-icons@v15/icons/facebook.svg" />
+</a>
 
-<p align="center">
-  <a href="https://t.me/shadexe"><img src="https://cdn.simpleicons.org/telegram/26A5E4" height="40" /></a>&nbsp;&nbsp;&nbsp;
-  <a href="https://facebook.com/shade.userX"><img src="https://cdn.simpleicons.org/facebook/1877F2" height="40" /></a>&nbsp;&nbsp;&nbsp;
-  <a href="https://instagram.com/x.shade108"><img src="https://cdn.simpleicons.org/instagram/E4405F" height="40" /></a>&nbsp;&nbsp;&nbsp;
-  <a href="https://github.com/Shadex-Nyx"><img src="https://cdn.simpleicons.org/github/white" height="40" /></a>
-</p>
+<br/>
+<br/>
 
----
-
-## 📫 Me contacter
-
-<div align="center">
+## 📫 How to reach me:
 
 | Telegram | Facebook | Instagram |
-|:---:|:---:|:---:|
-| <img src="https://api.qrserver.com/v1/create-qr-code/?size=150x150&color=26A5E4&data=https://t.me/shadexe" width="140"/> | <img src="https://api.qrserver.com/v1/create-qr-code/?size=150x150&color=1877F2&data=https://facebook.com/shade.userX" width="140"/> | <img src="https://api.qrserver.com/v1/create-qr-code/?size=150x150&color=E4405F&data=https://instagram.com/x.shade108" width="140"/> |
-| [@shadexe](https://t.me/shadexe) | [shade.userX](https://facebook.com/shade.userX) | [x.shade108](https://instagram.com/x.shade108) |
+| :---: | :---: | :---: |
+| <a href="https://t.me/shadexe"><img src="https://api.qrserver.com/v1/create-qr-code/?size=300x300&color=26A5E4&data=https://t.me/shadexe" width="200"/></a><p><b><a href="https://t.me/shadexe">@shadexe</a></b></p> | <a href="https://facebook.com/shade.userX"><img src="https://api.qrserver.com/v1/create-qr-code/?size=300x300&color=1877F2&data=https://facebook.com/shade.userX" width="200"/></a><p><b><a href="https://facebook.com/shade.userX">Shade</a></b></p> | <a href="https://instagram.com/x.shade108"><img src="https://api.qrserver.com/v1/create-qr-code/?size=300x300&color=E4405F&data=https://instagram.com/x.shade108" width="200"/></a><p><b><a href="https://instagram.com/x.shade108">x.shade108</a></b></p> |
 
-✉️ **Email :** [shadenyx444@gmail.com](mailto:shadenyx444@gmail.com)
+**✉️ Email:** shadenyx444@gmail.com
 
-<a href="https://github.com/Shadex-Nyx"><img src="https://img.shields.io/github/followers/Shadex-Nyx?label=Follow&style=social" /></a>
+[![GitHub: Shadex-Nyx](https://img.shields.io/github/followers/Shadex-Nyx?label=follow&style=social)](https://github.com/Shadex-Nyx)
+[![Telegram](https://img.shields.io/badge/Telegram-@shadexe-26A5E4?logo=telegram&logoColor=white)](https://t.me/shadexe)
+[![Instagram](https://img.shields.io/badge/Instagram-x.shade108-E4405F?logo=instagram&logoColor=white)](https://instagram.com/x.shade108)
 
-</div>
+**Learned Languages and Frameworks:**
 
----
+<code><img height="30" src="https://raw.githubusercontent.com/github/explore/80688e429a7d4ef2fca1e82350fe8e3517d3494d/topics/javascript/javascript.png"></code>
 
-## 🛠️ Langages & Outils
+**Tools used:**
+
+<code><img height="30" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/vscode/vscode-original-wordmark.svg"></code>
+
+## 📶 Github Stats
 
 <p align="center">
-  <img src="https://skillicons.dev/icons?i=js,vscode&theme=dark" />
+  <img src="https://github-profile-trophy.vercel.app/?username=Shadex-Nyx&theme=radical&no-frame=true&margin-w=10">
+  <br>
+  <br>
+
+  <a href="https://github.com/Shadex-Nyx">
+    <img align="center" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Shadex-Nyx&layout=compact&theme=radical&hide_border=true" style="margin-top: 10px;"/>
+  </a>
+  <br>
+  <br>
+
+  <a href="https://github.com/Shadex-Nyx">
+    <img align="center" src="https://github-readme-stats.vercel.app/api?username=Shadex-Nyx&show_icons=true&theme=radical&hide_border=true&line_height=27" alt="Shade's github stats" style="margin-top: 10px;"/>
+  </a>
+  <br>
+  <br>
+
+  <a href="https://github.com/Shadex-Nyx">
+    <img align="center" src="https://streak-stats.demolab.com?user=Shadex-Nyx&theme=radical&hide_border=true"
+      style="margin-top: 10px;"/>
+  </a>
 </p>
 
----
-
-## 📊 Mes stats GitHub
+## 📌 Mes projets
 
 <p align="center">
-  <img height="170" src="https://github-readme-stats.vercel.app/api?username=Shadex-Nyx&show_icons=true&theme=tokyonight&hide_border=true" />
-  <img height="170" src="https://streak-stats.demolab.com?user=Shadex-Nyx&theme=tokyonight&hide_border=true" />
-</p>
-
-<p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:24243e,50:302b63,100:0f0c29&height=120&section=footer" />
+  <a href="https://github.com/Shadex-Nyx/Shadex-Public">
+    <img align="center" src="https://github-readme-stats.vercel.app/api/pin/?username=Shadex-Nyx&repo=Shadex-Public&theme=radical&hide_border=true" style="margin-top: 10px;"/>
+  </a>
+  <a href="https://github.com/Shadex-Nyx/hikari-ai">
+    <img align="center" src="https://github-readme-stats.vercel.app/api/pin/?username=Shadex-Nyx&repo=hikari-ai&theme=radical&hide_border=true" style="margin-top: 10px;"/>
+  </a>
 </p>
