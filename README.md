@@ -30,7 +30,7 @@
 
 | Telegram | Facebook | Instagram |
 | :---: | :---: | :---: |
-| <a href="https://t.me/shadexe"><img src="https://api.qrserver.com/v1/create-qr-code/?size=300x300&color=26A5E4&data=https://t.me/shadexe" width="200"/></a><p><b><a href="https://t.me/shadexe">@shadexe</a></b></p> | <a href="https://facebook.com/shade.userX"><img src="https://api.qrserver.com/v1/create-qr-code/?size=300x300&color=1877F2&data=https://facebook.com/shade.userX" width="200"/></a><p><b><a href="https://facebook.com/shade.userX">shade.userX</a></b></p> | <a href="https://instagram.com/x.shade108"><img src="https://api.qrserver.com/v1/create-qr-code/?size=300x300&color=E4405F&data=https://instagram.com/x.shade108" width="200"/></a><p><b><a href="https://instagram.com/x.shade108">x.shade108</a></b></p> |
+| <a href="https://t.me/shadexe"><img src="https://raw.githubusercontent.com/Shadex-Nyx/Shadex-Nyx/main/sources/qr-telegram.svg" width="200"/></a><p><b><a href="https://t.me/shadexe">@shadexe</a></b></p> | <a href="https://facebook.com/shade.userX"><img src="https://raw.githubusercontent.com/Shadex-Nyx/Shadex-Nyx/main/sources/qr-facebook.svg" width="200"/></a><p><b><a href="https://facebook.com/shade.userX">shade.userX</a></b></p> | <a href="https://instagram.com/x.shade108"><img src="https://raw.githubusercontent.com/Shadex-Nyx/Shadex-Nyx/main/sources/qr-instagram.svg" width="200"/></a><p><b><a href="https://instagram.com/x.shade108">x.shade108</a></b></p> |
 
 **✉️ Email:** shadenyx444@gmail.com
 
