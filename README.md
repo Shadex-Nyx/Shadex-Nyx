@@ -49,25 +49,24 @@
 ## 📶 Github Stats
 
 <p align="center">
-  <img src="https://github-profile-trophy.vercel.app/?username=Shadex-Nyx&theme=radical&no-frame=true&margin-w=10">
+  <img src="https://github-trophies.vercel.app/?username=Shadex-Nyx&theme=radical&no-frame=true&margin-w=10">
   <br>
   <br>
 
   <a href="https://github.com/Shadex-Nyx">
-    <img align="center" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Shadex-Nyx&layout=compact&theme=radical&hide_border=true" style="margin-top: 10px;"/>
+    <img align="center" src="https://github-stats-extended.vercel.app/api/top-langs/?username=Shadex-Nyx&layout=compact&theme=radical&hide_border=true" style="margin-top: 10px;"/>
   </a>
   <br>
   <br>
 
   <a href="https://github.com/Shadex-Nyx">
-    <img align="center" src="https://github-readme-stats.vercel.app/api?username=Shadex-Nyx&show_icons=true&theme=radical&hide_border=true&line_height=27" alt="Shade's github stats" style="margin-top: 10px;"/>
+    <img align="center" src="https://github-stats-extended.vercel.app/api?username=Shadex-Nyx&show_icons=true&theme=radical&hide_border=true&line_height=27" alt="Shade's github stats" style="margin-top: 10px;"/>
   </a>
   <br>
   <br>
 
   <a href="https://github.com/Shadex-Nyx">
-    <img align="center" src="https://streak-stats.demolab.com?user=Shadex-Nyx&theme=radical&hide_border=true"
-      style="margin-top: 10px;"/>
+    <img align="center" src="https://streak-stats.demolab.com?user=Shadex-Nyx&theme=radical&hide_border=true" style="margin-top: 10px;"/>
   </a>
 </p>
 
@@ -75,9 +74,9 @@
 
 <p align="center">
   <a href="https://github.com/Shadex-Nyx/Shadex-Public">
-    <img align="center" src="https://github-readme-stats.vercel.app/api/pin/?username=Shadex-Nyx&repo=Shadex-Public&theme=radical&hide_border=true" style="margin-top: 10px;"/>
+    <img align="center" src="https://github-stats-extended.vercel.app/api/pin/?username=Shadex-Nyx&repo=Shadex-Public&theme=radical&hide_border=true" style="margin-top: 10px;"/>
   </a>
   <a href="https://github.com/Shadex-Nyx/hikari-ai">
-    <img align="center" src="https://github-readme-stats.vercel.app/api/pin/?username=Shadex-Nyx&repo=hikari-ai&theme=radical&hide_border=true" style="margin-top: 10px;"/>
+    <img align="center" src="https://github-stats-extended.vercel.app/api/pin/?username=Shadex-Nyx&repo=hikari-ai&theme=radical&hide_border=true" style="margin-top: 10px;"/>
   </a>
 </p>
