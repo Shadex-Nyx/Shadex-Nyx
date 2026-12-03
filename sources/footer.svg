@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 140" width="1200" height="140">
+<defs><linearGradient id="w" x1="0" x2="1"><stop offset="0" stop-color="#8B5CF6"/><stop offset="1" stop-color="#22D3EE"/></linearGradient>
+<clipPath id="c"><rect width="1200" height="140" rx="24"/></clipPath></defs>
+<g clip-path="url(#c)"><rect width="1200" height="140" fill="#0B0B1A"/>
+<path fill="url(#w)" opacity="0.35"><animate attributeName="d" dur="8s" repeatCount="indefinite" values="M0 40 Q300 0 600 40 T1200 40 V0 H0Z;M0 40 Q300 80 600 40 T1200 40 V0 H0Z;M0 40 Q300 0 600 40 T1200 40 V0 H0Z"/></path>
+<path fill="url(#w)" opacity="0.6"><animate attributeName="d" dur="6s" repeatCount="indefinite" values="M0 20 Q300 50 600 20 T1200 20 V0 H0Z;M0 20 Q300 -10 600 20 T1200 20 V0 H0Z;M0 20 Q300 50 600 20 T1200 20 V0 H0Z"/></path>
+<text x="600" y="100" text-anchor="middle" font-family="'Segoe UI',Inter,Helvetica,Arial,sans-serif" font-size="18" letter-spacing="5" fill="#A78BFA">MERCI DE TA VISITE  ·  À BIENTÔT</text>
+</g></svg>
